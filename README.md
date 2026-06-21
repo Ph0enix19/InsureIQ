@@ -21,6 +21,10 @@ Insurance claim review involves routing, evidence gathering, risk assessment, an
   - Recommended next steps
 - Dashboard-style result view with claim type confidence, risk meter, extracted fields, flags, summary, and actions.
 
+## Preview
+
+<img width="1532" height="1095" alt="InsureIQ preview" src="https://github.com/user-attachments/assets/32f63ef4-0c32-466e-a34b-a38cdeae3928" />
+
 ## Tech Stack
 
 - **Frontend:** React 18, Vite, Tailwind CSS dependency, lucide-react, Axios
@@ -149,8 +153,7 @@ Open the Vite local URL, usually `http://localhost:5173`.
 
 ## Screenshots / Demo
 
-- [TODO: add screenshot of the claim input page]
-- [TODO: add screenshot of the analysis result view]
+- Preview image included above from the current repository assets.
 - [TODO: add a short demo GIF or deployed frontend link if available]
 
 ## Current Status
@@ -163,7 +166,7 @@ Prototype / decision-support app. It does not make final insurance decisions, do
 - Add input validation and safer JSON parsing around LLM output.
 - Add claim persistence, audit trail, and reviewer notes.
 - Add more realistic training data and model evaluation metrics.
-- Add screenshots, demo video, and deployment instructions after services are hosted.
+- Add demo video and deployment instructions after services are hosted.
 
 ## What I Learned
 
