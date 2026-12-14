@@ -35,10 +35,10 @@ Insurance claim review involves routing, evidence gathering, risk assessment, an
 
 ## My Role / Contribution
 
-The repo shows work across the frontend, Node gateway, and Python ML service. The exact solo/team contribution split is not visible from the code alone.
+Solo engineering project built end-to-end across all three tiers:
 
-- [TODO: clarify whether this was solo, coursework, hackathon, or team work]
-- [TODO: clarify your exact ownership: UI, Express API, ML service, model training, deployment, or documentation]
+- Built the React/Vite operator interface, Node.js/Express orchestration gateway, and Python/Flask ML microservice.
+- Trained the scikit-learn TF-IDF + Multinomial Naive Bayes claim classifier and integrated Groq Llama 3.3 structured field extraction and rule-based risk scoring.
 
 ## Project Structure
 
@@ -151,10 +151,9 @@ npm run dev
 
 Open the Vite local URL, usually `http://localhost:5173`.
 
-## Screenshots / Demo
+## Preview and Local Demo
 
-- Preview image included above from the current repository assets.
-- [TODO: add a short demo GIF or deployed frontend link if available]
+The dashboard preview screenshot is shown in the Preview section above. Follow the Run Locally steps to exercise the three-tier claim analysis flow locally.
 
 ## Current Status
 
